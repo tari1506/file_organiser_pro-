@@ -1,0 +1,29 @@
+# File Organizer Pro - Python Dependencies
+# Core Data Processing
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Data Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Image Processing (Domain-Specific Library)
+opencv-python>=4.8.0
+Pillow>=10.0.0
+
+# GUI Framework
+# tkinter comes with Python standard library
+
+# Additional Utilities
+python-dateutil>=2.8.2
+
+# Testing (Optional)
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# Code Quality (Optional)
+pylint>=2.17.0
+black>=23.0.0
+
+# Documentation (Optional)
+sphinx>=7.0.0

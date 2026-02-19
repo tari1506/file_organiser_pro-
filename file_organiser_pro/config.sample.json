@@ -1,0 +1,36 @@
+{
+    "app": {
+        "name": "File Organizer Pro",
+        "version": "1.0.0",
+        "window_size": "1400x900",
+        "theme": "clam"
+    },
+    "logging": {
+        "level": "INFO",
+        "format": "%(asctime)s - %(name)s - %(levelname)s - %(message)s",
+        "file_pattern": "file_organizer_%Y%m%d.log"
+    },
+    "organization": {
+        "default_mode": "category",
+        "copy_by_default": true,
+        "date_format": "%Y/%m",
+        "handle_duplicates": "rename"
+    },
+    "analysis": {
+        "max_file_size_mb": 5000,
+        "exclude_hidden": true,
+        "calculate_hashes": true
+    },
+    "visualization": {
+        "style": "seaborn",
+        "color_palette": "husl",
+        "figure_dpi": 100,
+        "save_format": "png"
+    },
+    "advanced": {
+        "thread_pool_size": 4,
+        "cache_enabled": true,
+        "auto_clean_logs": true,
+        "log_retention_days": 30
+    }
+}
